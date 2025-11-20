@@ -1,0 +1,9 @@
+boto3
+pyarrow
+scikit-learn==1.6.1
+xgboost
+pandas
+numpy
+seaborn
+matplotlib
+ipykernel
